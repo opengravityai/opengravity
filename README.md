@@ -6,11 +6,11 @@ OpenGravity asks what rules would make cooperation pay better than conflict, for
 
 ## Start here: the Exploit Register
 
-**[EXPLOIT-REGISTER.md](EXPLOIT-REGISTER.md)** lists 41 ways our proposals could be gamed, captured or broken, by AI systems or by people. Each entry gives the exploit, a proposed patch, and the risk that's left. 25 are still open, and none has been tested yet.
+**[EXPLOIT-REGISTER.md](EXPLOIT-REGISTER.md)** lists 45 ways our proposals could be gamed, captured or broken, by AI systems or by people. Each entry gives the exploit, a proposed patch, and the risk that's left. 29 are still open, and none has been tested yet.
 
 ## Take a crack at it
 
-Find the 42nd, or break one of our patches.
+Find the 46th, or break one of our patches.
 
 - **[Report an exploit](https://github.com/opengravityai/opengravity/issues/new?template=exploit-report.md)**
 - **[Propose a patch](https://github.com/opengravityai/opengravity/issues/new?template=patch-proposal.md)**
