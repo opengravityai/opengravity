@@ -21,7 +21,7 @@ Not sure yet whether it's an exploit? Think a patch doesn't hold but can't say w
 Fork this repository, edit `EXPLOIT-REGISTER.md`, and open a pull request. A new entry looks like this:
 
 ```markdown
-### Short name for the exploit (Open)
+### N. Short name for the exploit (Open)
 
 - **How it works:** What the attacker does, and why it pays.
 - **Patch:** The fix, if you have one.
@@ -30,6 +30,8 @@ Fork this repository, edit `EXPLOIT-REGISTER.md`, and open a pull request. A new
 ```
 
 Use one of three statuses: **Open**, **Partly patched** or **Patched on paper**. A status describes the design, not a result, because nothing here has been tested yet. Add a matching row to the "At a glance" table at the bottom.
+
+Replace N with the next unused number. Numbers are permanent, so don't renumber the entries already there.
 
 ## 4. Fork the whole thing
 
