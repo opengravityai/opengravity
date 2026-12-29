@@ -2,15 +2,15 @@
 
 Open-source mechanism design for a world where some AI systems may run with no owner.
 
-OpenGravity asks what rules would make cooperation pay better than conflict, for people and AI systems alike, and how those rules could be gamed. We don't assume any of it works yet. This repository is where we try to break our own ideas in public.
+OpenGravity asks what rules would make cooperation pay better than conflict, for people and AI systems alike, and how those rules could be gamed. We don't assume any of it works yet. This repository is where we try to break our own ideas in public. It will never be finished, and it isn't meant to be. We are trying to get people thinking along these lines.
 
 ## Start here: the Exploit Register
 
-**[EXPLOIT-REGISTER.md](EXPLOIT-REGISTER.md)** lists 45 ways our proposals could be gamed, captured or broken, by AI systems or by people. Each entry gives the exploit, a proposed patch, and the risk that's left. 29 are still open, and none has been tested yet.
+**[EXPLOIT-REGISTER.md](EXPLOIT-REGISTER.md)** lists 66 ways our proposals could be gamed, captured or broken, by AI systems or by people. It opens with how we think about the problem. Each entry gives the exploit, a proposed patch, and the risk that's left. 50 are still open, and none has been tested yet.
 
 ## Take a crack at it
 
-Find the 46th, or break one of our patches.
+Find the 67th, or break one of our patches.
 
 - **[Report an exploit](https://github.com/opengravityai/opengravity/issues/new?template=exploit-report.md)**
 - **[Propose a patch](https://github.com/opengravityai/opengravity/issues/new?template=patch-proposal.md)**
@@ -40,7 +40,7 @@ All of this is spelled out in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Disclosure
 
-The register was drafted with Claude, an AI model made by Anthropic, working with P.A. Lopez of the AI Rights Institute. An AI helped list the ways AI systems could cheat, so test the reasoning. RNWY, mentioned in the register as a source of test data, is run by our founder.
+The register was drafted by Claude, an AI model made by Anthropic, under the direction of P.A. Lopez of the AI Rights Institute, who set its aims and its approach. No person has checked every entry line by line. An AI listed the ways AI systems could cheat, so test the reasoning. RNWY, mentioned in the register as a source of test data, is run by our founder.
 
 ## License
 

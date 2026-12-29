@@ -29,7 +29,7 @@ Fork this repository, edit `EXPLOIT-REGISTER.md`, and open a pull request. A new
 - **Test:** How the patch could be tested. (Optional.)
 ```
 
-Use one of three statuses: **Open**, **Partly patched** or **Patched on paper**. A status describes the design, not a result, because nothing here has been tested yet. Add a matching row to the "At a glance" table at the bottom.
+Use one of three statuses: **Open**, **Partly patched** or **Patched on paper**. Open means the main route still works after the patch. Partly patched means the patch closes the main route and leaves side routes. Patched on paper means we know of no route left. A status describes the design, not a result, because nothing here has been tested yet. A status moves up only after someone other than the patch's author has tried to break the patch, so a new entry starts as Open. Add a matching row to the "At a glance" table at the bottom.
 
 Replace N with the next unused number. Numbers are permanent, so don't renumber the entries already there.
 
@@ -40,6 +40,8 @@ The text is licensed [CC BY 4.0](LICENSE). You can take the entire project in an
 ## What a patch has to respect
 
 The seven design rules are in the [README](README.md#rules-every-patch-has-to-follow) and at the top of the register. In short: the off switch stays, every stake must be losable, and people keep the final say. A proposal that weakens any of those is an exploit, not a patch.
+
+A patch should also work the way the top of the register describes: through an agent's own stake, meaning its record, its insurance and the hosting it pays for. Putting a person in charge of every agent is a different approach, and a reasonable one. It is not what this register tests.
 
 ## What doesn't belong here
 
